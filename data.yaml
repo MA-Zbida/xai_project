@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['agent', 'agent1', 'agent2', 'op', 'op1', 'op2', 'projectile1', 'projectile2', 'projectile3', 'projectile4', 'projectile5', 'weapon_exist']
+
+roboflow:
+  workspace: fruit-ninja-8claq
+  project: my-first-project-rguvt
+  version: 5
+  license: MIT
+  url: https://universe.roboflow.com/fruit-ninja-8claq/my-first-project-rguvt/dataset/5
